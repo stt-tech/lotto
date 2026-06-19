@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大乐透 · 预测详情</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-game="dlt">
+<nav>
+  <a href="../index.html" class="logo">🎯 预测系统</a>
+  <a href="../index.html">首页</a>
+  <a href="ssq.html">双色球</a>
+  <a href="dlt.html" class="active">大乐透</a>
+  <a href="compare.html">对比复盘</a>
+</nav>
+
+<div class="container">
+  <div class="flex" style="margin-bottom:16px;">
+    <h1 style="font-size:20px;" id="draw-title">大乐透 —</h1>
+    <span id="stage-badge" class="tag" style="background:#fff3cd; font-size:14px; padding:4px 12px;"></span>
+  </div>
+  <div class="text-muted" id="session-info" style="margin-bottom:16px;"></div>
+
+  <!-- Type 1: OPI -->
+  <div class="card">
+    <h2>🔮 运营方OPI预测</h2>
+    <div id="operator-list"></div>
+  </div>
+
+  <!-- Type 1: 覆盖单注 -->
+  <div class="card">
+    <h2>📌 覆盖单注 <span id="coverage-info" class="text-muted" style="font-weight:400;"></span></h2>
+    <div id="coverage-list"></div>
+    <div class="pagination">
+      <button id="btn-prev">← 上一注</button>
+      <span class="page-info" id="page-info"></span>
+      <button id="btn-next">下一注 →</button>
+    </div>
+  </div>
+
+  <!-- Type 2: 复式推荐 -->
+  <div class="card">
+    <h2>📦 复式推荐</h2>
+    <table>
+      <tr><th>方案</th><th>注数</th><th>费用</th><th>推荐号码</th></tr>
+      <tr>
+        <td id="compound-strategy">—</td>
+        <td id="compound-tickets">—</td>
+        <td id="compound-cost">—</td>
+        <td id="compound-numbers">—</td>
+      </tr>
+    </table>
+  </div>
+</div>
+
+<script src="../js/app.js"></script>
+<script>loadDetail('dlt');</script>
+</body>
+</html>

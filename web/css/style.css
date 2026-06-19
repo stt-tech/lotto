@@ -1,0 +1,83 @@
+/* ========================================
+   lotto 预测系统 · 样式
+   ======================================== */
+
+:root {
+  --red: #dc3545; --blue: #0d6efd; --orange: #fd7e14; --green: #198754;
+  --bg: #f5f7fa; --card: #fff; --text: #1a1a2e; --text2: #6c757d;
+  --shadow: 0 2px 12px rgba(0,0,0,.08); --radius: 12px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+       background: var(--bg); color: var(--text); line-height: 1.6; }
+
+/* 导航 */
+nav { background: var(--card); box-shadow: 0 1px 4px rgba(0,0,0,.06);
+      padding: 12px 24px; display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+nav .logo { font-weight: 700; font-size: 18px; color: var(--text); text-decoration: none; }
+nav a { color: var(--text2); text-decoration: none; font-size: 14px; padding: 4px 8px; border-radius: 6px; }
+nav a:hover, nav a.active { color: var(--blue); background: #e8f0fe; }
+
+.container { max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+
+/* 卡片 */
+.card { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow);
+        padding: 20px; margin-bottom: 16px; }
+.card h2 { font-size: 16px; margin-bottom: 12px; color: var(--text2); }
+
+/* 号码球 */
+.ball { display: inline-flex; align-items: center; justify-content: center;
+        width: 36px; height: 36px; border-radius: 50%; margin: 2px;
+        font-size: 14px; font-weight: 600; color: #fff; }
+.ball-red { background: var(--red); }
+.ball-blue { background: var(--blue); }
+.ball-orange { background: var(--orange); }
+.ball-green { background: var(--green); }
+.ball-sm { width: 28px; height: 28px; font-size: 11px; }
+
+/* 号码行 */
+.numbers-row { display: flex; align-items: center; gap: 4px; flex-wrap: wrap;
+               padding: 6px 0; border-bottom: 1px solid #f0f0f0; }
+.numbers-row .meta { color: var(--text2); font-size: 12px; margin-left: 8px; }
+
+/* 仪表盘状态卡 */
+.status-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.status-card { padding: 20px; border-radius: var(--radius); color: #fff; }
+.status-card.ssq { background: linear-gradient(135deg, var(--red), #e83e8c); }
+.status-card.dlt { background: linear-gradient(135deg, var(--orange), #e67e22); }
+.status-card .label { font-size: 12px; opacity: .85; }
+.status-card .value { font-size: 28px; font-weight: 700; margin: 4px 0; }
+.status-card .sub { font-size: 13px; opacity: .85; }
+
+/* 表格 */
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th { text-align: left; padding: 8px 12px; color: var(--text2); font-weight: 600;
+     border-bottom: 2px solid #eee; }
+td { padding: 8px 12px; border-bottom: 1px solid #f0f0f0; }
+
+/* 标签 */
+.tag { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 12px; font-weight: 600; }
+.tag-official { background: #d4edda; color: #155724; }
+.tag-test { background: #fff3cd; color: #856404; }
+
+/* 分页控制 */
+.pagination { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
+.pagination button { padding: 6px 16px; border: 1px solid #ddd; border-radius: 6px;
+                     background: var(--card); cursor: pointer; font-size: 13px; }
+.pagination button:hover { background: #f0f0f0; }
+.pagination .page-info { font-size: 13px; color: var(--text2); }
+
+/* 响应式 */
+@media (max-width: 640px) {
+  .status-grid { grid-template-columns: 1fr; }
+  .container { padding: 12px 8px; }
+  .ball { width: 30px; height: 30px; font-size: 12px; }
+}
+
+/* 工具 */
+.mt-8 { margin-top: 8px; }
+.mb-8 { margin-bottom: 8px; }
+.text-center { text-align: center; }
+.text-muted { color: var(--text2); font-size: 13px; }
+.flex { display: flex; align-items: center; gap: 8px; }

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>对比复盘 · 预测 vs 实际</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<nav>
+  <a href="../index.html" class="logo">🎯 预测系统</a>
+  <a href="../index.html">首页</a>
+  <a href="ssq.html">双色球</a>
+  <a href="dlt.html">大乐透</a>
+  <a href="compare.html" class="active">对比复盘</a>
+</nav>
+
+<div class="container">
+  <h1 style="font-size:20px; margin-bottom:16px;">📊 预测 vs 实际 对比复盘</h1>
+
+  <div class="card">
+    <h2>历史记录</h2>
+    <table id="history-table">
+      <thead>
+        <tr><th>游戏</th><th>期号</th><th>策略</th><th>标记</th><th>最高奖</th><th>中奖金额</th></tr>
+      </thead>
+      <tbody>
+        <tr><td colspan="6" class="text-center text-muted">加载中...</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="card text-muted text-center">
+    说明：开奖后运行 <code>python scripts/check_results.py --all</code> 自动对比，
+    然后运行 <code>python scripts/export_web_data.py</code> 更新数据。
+  </div>
+</div>
+
+<script src="../js/app.js"></script>
+<script>loadCompare();</script>
+</body>
+</html>
